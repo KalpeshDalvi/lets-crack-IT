@@ -1,0 +1,27 @@
+<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Soft gradient -->
+    <linearGradient id="softGrad" x1="20" y1="40" x2="160" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A4DFFF"/>
+      <stop offset="45%" stop-color="#4AB3FF"/>
+      <stop offset="100%" stop-color="#297BFF"/>
+    </linearGradient>
+    <style>
+      .circuit { stroke:#E8F4FF; stroke-width:6; stroke-linecap:round; }
+    </style>
+  </defs>
+
+  <!-- Cloud shape -->
+  <path d="M120 130H70C45 130 25 115 25 90C25 70 40 55 60 52C65 32 82 20 102 20C132 20 157 43 160 73C180 75 195 92 195 112C195 130 182 145 165 150C155 153 145 155 132 155H120"
+    fill="url(#softGrad)" stroke="#E8F4FF" stroke-width="4"/>
+
+  <!-- Circuits -->
+  <line x1="78" y1="80" x2="78" y2="118" class="circuit"/>
+  <line x1="98" y1="70" x2="98" y2="118" class="circuit"/>
+  <line x1="118" y1="84" x2="118" y2="118" class="circuit"/>
+
+  <!-- Circuit dots -->
+  <circle cx="78" cy="76" r="7" fill="#E8F4FF"/>
+  <circle cx="98" cy="66" r="7" fill="#E8F4FF"/>
+  <circle cx="118" cy="80" r="7" fill="#E8F4FF"/>
+</svg>
